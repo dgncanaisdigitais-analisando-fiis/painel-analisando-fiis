@@ -1,7 +1,7 @@
 {
  "versao": "painel-v1",
- "gerado_em": "2026-12-26T10:48:43-03:00",
- "janela_desde": "2026-12-25T10:48:43-03:00",
+ "gerado_em": "2026-12-27T04:31:04-03:00",
+ "janela_desde": "2026-12-26T04:31:04-03:00",
  "pregao": {
   "data": "2026-11-27",
   "anterior": "2026-11-26",
@@ -125,64 +125,40 @@
    "url": "https://www.fundsexplorer.com.br/noticias/ibbp11-pl-sobe-apos-laudo-mm-valuations",
    "publicado_em": "2026-12-24T11:03-03:00",
    "resumo": "O fundo imobiliário Invista Brazilian Business Park (IBBP11) comunicou ao mercado, em 23 de dezembro de 2026, a reavaliação de seus ativos a valor justo, com…"
-  },
-  {
-   "titulo": "HGRU11 adquire imóvel de saúde no Rio por R$79,3 milhões",
-   "fonte": "Funds Explorer",
-   "fonte_url": "https://www.fundsexplorer.com.br/noticias",
-   "url": "https://www.fundsexplorer.com.br/noticias/hgru11-adquire-imovel-saude-rio-de-janeiro",
-   "publicado_em": "2026-12-23T20:58-03:00",
-   "resumo": "O HGRU11 (Pátria Renda Urbana) concluiu nesta quarta-feira (23) a aquisição do Edifício Standard Building, no centro do Rio de Janeiro, por R$ 79,3 milhões…"
-  },
-  {
-   "titulo": "IFIX fecha véspera de Natal em alta e acumula 4,56% na semana",
-   "fonte": "Funds Explorer",
-   "fonte_url": "https://www.fundsexplorer.com.br/noticias",
-   "url": "https://www.fundsexplorer.com.br/noticias/ifix-sobe-vespera-natal-alta-semanal",
-   "publicado_em": "2026-12-23T19:34-03:00",
-   "resumo": "O IFIX, principal índice de fundos imobiliários da B3, fechou o pregão desta quarta-feira (23) em alta, na véspera do feriado de Natal. O movimento consolidou…"
-  },
-  {
-   "titulo": "Fundo imobiliário INLG11 eleva ocupação do portfólio a 98%",
-   "fonte": "Funds Explorer",
-   "fonte_url": "https://www.fundsexplorer.com.br/noticias",
-   "url": "https://www.fundsexplorer.com.br/noticias/fundo-imobiliario-inlg11-eleva-ocupacao-98",
-   "publicado_em": "2026-12-23T17:41-03:00",
-   "resumo": "O fundo imobiliário INLG11 (Inter Logístico) fechou, em 18 de dezembro, um novo contrato de locação que elevou a taxa de ocupação de seu portfólio para 98%. O…"
   }
  ],
  "destaques": [
   {
-   "titulo": "XPCI11: R$ 0,85 por cota, 49 CRIs e R$ 741,91 milhões na carteira | Relatório de novembro/2026",
-   "url": "https://www.analisandofiis.com.br/2026/12/xpci11-r-085-por-cota-49-cris-e-r-74191.html",
+   "titulo": "XPCA11: R$ 0,09 por cota, yield de 1,54% e Agrogalaxy em recuperação | Relatório de novembro/2026",
+   "url": "https://www.analisandofiis.com.br/2026/12/xpca11-r-009-por-cota-yield-de-154-e.html",
    "categoria": "Relatório gerencial",
-   "data": "2026-12-24",
+   "data": "2026-12-26",
+   "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/fiagro.jpg",
+   "ticker": "XPCA11"
+  },
+  {
+   "titulo": "HABT11: R$ 0,95 por cota, resultado de R$ 1,09 por cota e 82% em CRIs | Relatório de novembro/2026",
+   "url": "https://www.analisandofiis.com.br/2026/12/habt11-r-095-por-cota-resultado-de-r.html",
+   "categoria": "Relatório gerencial",
+   "data": "2026-12-26",
    "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/papel.jpg",
-   "ticker": "XPCI11"
+   "ticker": "HABT11"
   },
   {
-   "titulo": "OIAG11: distribui R$ 0,100 por cota e reserva cai para R$ 0,128 | Relatório de novembro/2026",
-   "url": "https://www.analisandofiis.com.br/2026/12/oiag11-distribui-r-0100-por-cota-e.html",
+   "titulo": "HREC11: R$ 0,10 por cota, Thera amortizado e taxa de performance adiada | Relatório de novembro/2026",
+   "url": "https://www.analisandofiis.com.br/2026/12/hrec11-r-010-por-cota-thera-amortizado.html",
    "categoria": "Relatório gerencial",
-   "data": "2026-12-24",
-   "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/fiagro.jpg",
-   "ticker": "OIAG11"
+   "data": "2026-12-26",
+   "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/papel.jpg",
+   "ticker": "HREC11"
   },
   {
-   "titulo": "SNAG11: recompra de 310.765 cotas e distribuição de R$ 0,12 por cota | Relatório de novembro/2026",
-   "url": "https://www.analisandofiis.com.br/2026/12/snag11-recompra-de-310765-cotas-e.html",
+   "titulo": "RBHY11: R$ 0,88 por cota, reserva zerada e CRI com parcelas em atraso | Relatório de novembro/2026",
+   "url": "https://www.analisandofiis.com.br/2026/12/rbhy11-r-088-por-cota-reserva-zerada-e.html",
    "categoria": "Relatório gerencial",
-   "data": "2026-12-24",
-   "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/fiagro.jpg",
-   "ticker": "SNAG11"
-  },
-  {
-   "titulo": "SNFZ11: R$ 0,10 por cota, 18.319 cotistas e reserva de R$ 0,054 | Relatório de novembro/2026",
-   "url": "https://www.analisandofiis.com.br/2026/12/snfz11-r-010-por-cota-18319-cotistas-e.html",
-   "categoria": "Relatório gerencial",
-   "data": "2026-12-24",
-   "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/fiagro.jpg",
-   "ticker": "SNFZ11"
+   "data": "2026-12-26",
+   "banner_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners/papel.jpg",
+   "ticker": "RBHY11"
   }
  ],
  "fundos": {
@@ -198,27 +174,6 @@
    "video_url": "https://youtu.be/TS8GcmIQrj8?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/fpng11-resultado-de-r-070-por-cota-e.html"
   },
-  "HSML11": {
-   "nome": "HSI MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "shopping",
-   "fechamento": 83.61,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.75,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397171"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403622",
-    "competencia": "dezembro/2026"
-   },
-   "video_url": "https://youtu.be/UDfgmdC1--4?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/hsml11-r-075-por-cota-com-resultado-de.html"
-  },
   "INDE11": {
    "nome": "INTER DESENVOLVIMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -230,6 +185,27 @@
    },
    "video_url": "https://youtu.be/13R3qn_SpBQ?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/inde11-jml-com-15-do-vgv-vendido-contra.html"
+  },
+  "HTMX11": {
+   "nome": "HOTEL MAXINVEST FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 134.5,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 1.2,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-07",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396957"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-01",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399066",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/woZfPVlKagQ?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/htmx11-r-120-por-cota-e-648-unidades.html"
   },
   "OUJP11": {
    "nome": "OURINVEST JPP FUNDO DE INVESTIMENTO IMOBILIÁRIO DE  RESPONSABILIDADE LIMITADA",
@@ -251,6 +227,37 @@
    },
    "analise_url": "https://www.analisandofiis.com.br/2026/10/oujp11-r-120-por-cota-reorganizacao.html",
    "video_url": "https://youtu.be/l6ENfCvobJk?sub_confirmation=1"
+  },
+  "RCFF11": {
+   "nome": "PATRIA DESENVOLVIMENTO COMERCIAL FEEDER FOF - FUNDO DE INVESTIMENTO IMOBILIÁRIO RL",
+   "tipo": "FII",
+   "banner": "fundo_de_fundos",
+   "provento": {
+    "valor": 0.246,
+    "tipo": "rendimento",
+    "data_com": "2026-12-11",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408498"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416366",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rcff11-70-no-rbr-desenvolvimento.html",
+   "video_url": "https://youtu.be/SNRaEFXhJ8Y?sub_confirmation=1"
+  },
+  "RDLI11": {
+   "nome": "RBR DESENVOLVIMENTO LOGÍSTICO I - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "relatorio": {
+    "data_entrega": "2026-12-04",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402410",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/rdli11-r-13857-para-cada-r-100-da.html",
+   "video_url": "https://youtu.be/HCQvH6zgy9c?sub_confirmation=1"
   },
   "RBRI11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RBR DESENVOLVIMENTO III RESPONSABILIDADE LIMITADA",
@@ -320,23 +327,6 @@
    "video_url": "https://youtu.be/KeMnGhNa01c?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/btyu11-valor-patrimonial-de-r-2099.html"
   },
-  "IVBP11": {
-   "nome": "INVISTA BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.07995963,
-    "tipo": "rendimento",
-    "data_com": "2026-12-14",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410861"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-17",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1415203",
-    "competencia": "novembro/2026"
-   }
-  },
   "RBRR11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII PATRIA RENDIMENTO HIGH GRADE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -368,6 +358,23 @@
    "video_url": "https://youtu.be/5keAtWnxIus?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/bmlt11-opera-lancado-8-propostas-em-um.html"
   },
+  "IVBP11": {
+   "nome": "INVISTA BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.07995963,
+    "tipo": "rendimento",
+    "data_com": "2026-12-14",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410861"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-17",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1415203",
+    "competencia": "novembro/2026"
+   }
+  },
   "RZZI11": {
    "nome": "RAIZZ DESENVOLVIMENTO II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -398,6 +405,82 @@
    },
    "analise_url": "https://www.analisandofiis.com.br/2026/12/immb11-backlog-de-r-1635-milhoes-e-nova.html",
    "video_url": "https://youtu.be/pEfmvYGchj4?sub_confirmation=1"
+  },
+  "MMPD11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MAUÁ CAPITAL MPD DESENVOLVIMENTO RESIDENCIAL RESP LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.64534445,
+    "tipo": "rendimento",
+    "data_com": "2026-12-17",
+    "data_pagamento": "2026-12-28",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1415032"
+   }
+  },
+  "BTWR11": {
+   "nome": "BTOWERS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "provento": {
+    "valor": 0.6,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397154"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-16",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414633",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/btwr11-r-070-por-cota-e-novas-locacoes.html",
+   "video_url": "https://youtu.be/fFdE9Yndd74?sub_confirmation=1"
+  },
+  "SPG211": {
+   "nome": "SPGM II FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.07924679,
+    "tipo": "rendimento",
+    "data_com": "2026-11-27",
+    "data_pagamento": "2026-12-04",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1394741"
+   }
+  },
+  "LPLP11": {
+   "nome": "LAGO DA PEDRA - FUNDO DE INVESTIMENTO IMOBILIÁRIO  RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.001955,
+    "tipo": "amortizacao",
+    "data_com": "2026-12-04",
+    "data_pagamento": "2026-12-15",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402778"
+   }
+  },
+  "AAZQ11": {
+   "nome": "AZ QUEST SOLE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - FIAGRO - IMOBILIÁRIO",
+   "tipo": "FIAGRO",
+   "banner": "fiagro",
+   "fechamento": 5.5,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.05,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397106"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-11",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408932",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/_j6okWaNZ1g?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/aazq11-rendimento-volta-com-r-005-por.html"
   },
   "ABCP11": {
    "nome": "GRAND PLAZA SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -462,6 +545,16 @@
    "video_url": "https://youtu.be/tQpWY9K9KzA?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/afhi11-rendimento-de-r-097-por-cota-e.html"
   },
+  "HSRE11": {
+   "nome": "BTG PACTUAL RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "relatorio": {
+    "data_entrega": "2026-12-02",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399249",
+    "competencia": "novembro/2026"
+   }
+  },
   "AGRX11": {
    "nome": "FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS EXES ARAGUAIA - FIAGRO - IMOBILIÁRIO",
    "tipo": "FIAGRO",
@@ -522,8 +615,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420563",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/ajfi11-r-006-por-cota-ocupacao-de-958-e.html",
-   "video_url": "https://youtu.be/xyzL6E4IL2A?sub_confirmation=1"
+   "video_url": "https://youtu.be/6nrEedothbo?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/ajfi11-paga-r-0057-por-cota-e-gera-r.html"
   },
   "ALZC11": {
    "nome": "ALIANZA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -644,6 +737,20 @@
    "video_url": "https://youtu.be/ooLybP3goZ8?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/arte11-r-010-por-cota-e-inadimplencia.html"
   },
+  "AAGR11": {
+   "nome": "ASSET BANK AGRONEGÓCIOS FIAGRO - DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+   "tipo": "FIAGRO",
+   "banner": "fiagro",
+   "fechamento": 91.53,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 1.250261,
+    "tipo": "rendimento",
+    "data_com": "2026-12-08",
+    "data_pagamento": "2026-12-15",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1404287"
+   }
+  },
   "ATSA11": {
    "nome": "HEDGE ATRIUM SHOPPING SANTO ANDRÉ FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -685,6 +792,18 @@
    },
    "video_url": "https://youtu.be/X_u61l6MKyc?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/bbfo11-r-067-por-cota-e-11-meses.html"
+  },
+  "CENU11": {
+   "nome": "CENU - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416361",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/cenu11-sem-rendimento-no-mes-e-obra-de.html",
+   "video_url": "https://youtu.be/-t0GGkQ_m7k?sub_confirmation=1"
   },
   "BBGO11": {
    "nome": "BB FUNDO DE INVESTIMENTO DE CRÉDITO FIAGRO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -833,6 +952,27 @@
    "video_url": "https://youtu.be/XoJMXwdxrgQ?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/blmg11-retorno-de-113-negativos-em.html"
   },
+  "ARXD11": {
+   "nome": "ARX DOVER RECEBÍVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 6.62,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.09,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397379"
+   },
+   "relatorio": {
+    "data_entrega": "2026-11-06",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1371313",
+    "competencia": "agosto/2026"
+   },
+   "video_url": "https://youtu.be/7W2DxeMeqgk?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/arxd11-r-009-por-cota-com-reserva-e.html"
+  },
   "BLMO11": {
    "nome": "VBI OFFICE FUND II - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA",
    "tipo": "FII",
@@ -851,6 +991,27 @@
    },
    "video_url": "https://youtu.be/V4yV0ITiouE?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/blmo11-vacancia-sobe-de-77-para-237-com.html"
+  },
+  "BMLC11": {
+   "nome": "BM BRASCAN LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "fechamento": 100.04,
+   "data_fechamento": "2026-11-26",
+   "provento": {
+    "valor": 0.8,
+    "tipo": "rendimento",
+    "data_com": "2026-12-07",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403403"
+   },
+   "relatorio": {
+    "data_entrega": "2026-11-09",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1373175",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/26pKQDPs1vY?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/bmlc11-r-079-por-cota-e-quatro-andares.html"
   },
   "BNFS11": {
    "nome": "BANRISUL NOVAS FRONTEIRAS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
@@ -893,58 +1054,6 @@
    },
    "video_url": "https://youtu.be/iTnIC2W6vWc?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/bpml11-r-092-por-cota-resultado-de-r.html"
-  },
-  "MMPD11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MAUÁ CAPITAL MPD DESENVOLVIMENTO RESIDENCIAL RESP LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.64534445,
-    "tipo": "rendimento",
-    "data_com": "2026-12-17",
-    "data_pagamento": "2026-12-28",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1415032"
-   }
-  },
-  "BTWR11": {
-   "nome": "BTOWERS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "lajes",
-   "provento": {
-    "valor": 0.6,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397154"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-16",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414633",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/btwr11-r-070-por-cota-e-novas-locacoes.html",
-   "video_url": "https://youtu.be/fFdE9Yndd74?sub_confirmation=1"
-  },
-  "AAZQ11": {
-   "nome": "AZ QUEST SOLE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - FIAGRO - IMOBILIÁRIO",
-   "tipo": "FIAGRO",
-   "banner": "fiagro",
-   "fechamento": 5.5,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.05,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397106"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-11",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408932",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/_j6okWaNZ1g?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/aazq11-rendimento-volta-com-r-005-por.html"
   },
   "BRCO11": {
    "nome": "BRESCO LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -1065,6 +1174,18 @@
    "video_url": "https://youtu.be/F6jkZKOtZNI?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/btal11-distribui-r-100-por-cota-acima.html"
   },
+  "RZNE11": {
+   "nome": "CLASSE ÚNICA DO RIZA NERO FIAGRO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FIAGRO",
+   "banner": "fiagro",
+   "provento": {
+    "valor": 0.99440496,
+    "tipo": "amortizacao",
+    "data_com": "2026-12-16",
+    "data_pagamento": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414471"
+   }
+  },
   "BTCI11": {
    "nome": "BTG PACTUAL CRÉDITO IMOBILIÁRIO - FUNDO DE CRI - FI IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -1128,30 +1249,6 @@
    "video_url": "https://youtu.be/xs2NMy23WBc?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/bthi11-r-045-por-cota-distribuidos-e.html"
   },
-  "SPG211": {
-   "nome": "SPGM II FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.07924679,
-    "tipo": "rendimento",
-    "data_com": "2026-11-27",
-    "data_pagamento": "2026-12-04",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1394741"
-   }
-  },
-  "LPLP11": {
-   "nome": "LAGO DA PEDRA - FUNDO DE INVESTIMENTO IMOBILIÁRIO  RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.001955,
-    "tipo": "amortizacao",
-    "data_com": "2026-12-04",
-    "data_pagamento": "2026-12-15",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402778"
-   }
-  },
   "BTLG11": {
    "nome": "BTG PACTUAL LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -1172,6 +1269,44 @@
    },
    "video_url": "https://youtu.be/N9J8KTIl6tg?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/btlg11-r-081-por-cota-e-compra-de-r.html"
+  },
+  "RBRK11": {
+   "nome": "PATRIA PRIME OFFICES - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416358",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbrk11-resultado-de-r-020-por-cota-sem.html",
+   "video_url": "https://youtu.be/QwU4QBWHngc?sub_confirmation=1"
+  },
+  "IDUA11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO DE UNIDADES AUTÔNOMAS IV",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.05089985,
+    "tipo": "rendimento",
+    "data_com": "2026-12-21",
+    "data_pagamento": "2026-12-30",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1417540"
+   }
+  },
+  "VVCO11": {
+   "nome": "V2 EDIFÍCIOS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "fechamento": 9.01,
+   "data_fechamento": "2026-11-27",
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418878",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/vvco11-prejuizo-de-r-943-milhoes-e.html",
+   "video_url": "https://youtu.be/ujAzVj3Fsb8?sub_confirmation=1"
   },
   "BTRA11": {
    "nome": "BTG PACTUAL TERRAS AGRÍCOLAS FIAGRO RESPONSABILIDADE LIMITADA",
@@ -1229,37 +1364,6 @@
    "analise_url": "https://www.analisandofiis.com.br/2026/11/cacr11-sem-distribuicao-em-outubro-e.html",
    "video_url": "https://youtu.be/BwCaSxNAXug?sub_confirmation=1"
   },
-  "RCFF11": {
-   "nome": "PATRIA DESENVOLVIMENTO COMERCIAL FEEDER FOF - FUNDO DE INVESTIMENTO IMOBILIÁRIO RL",
-   "tipo": "FII",
-   "banner": "fundo_de_fundos",
-   "provento": {
-    "valor": 0.246,
-    "tipo": "rendimento",
-    "data_com": "2026-12-11",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408498"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416366",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rcff11-70-no-rbr-desenvolvimento.html",
-   "video_url": "https://youtu.be/SNRaEFXhJ8Y?sub_confirmation=1"
-  },
-  "RDLI11": {
-   "nome": "RBR DESENVOLVIMENTO LOGÍSTICO I - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "relatorio": {
-    "data_entrega": "2026-12-04",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402410",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/rdli11-r-13857-para-cada-r-100-da.html",
-   "video_url": "https://youtu.be/HCQvH6zgy9c?sub_confirmation=1"
-  },
   "CBOP11": {
    "nome": "CASTELLO BRANCO OFFICE PARK - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -1280,6 +1384,18 @@
    },
    "video_url": "https://youtu.be/GUW3GJ7Euso?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/cbop11-dois-locatarios-inadimplentes.html"
+  },
+  "OXRL11": {
+   "nome": "OXIGÊNIO 2 FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.869719,
+    "tipo": "rendimento",
+    "data_com": "2026-12-04",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402043"
+   }
   },
   "CCME11": {
    "nome": "CANUMA CAPITAL MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -1344,6 +1460,37 @@
    "video_url": "https://youtu.be/1irrI4JbjcY?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/cjct11-ocupacao-de-74-38-de-44.html"
   },
+  "REME11": {
+   "nome": "RB MULTIESTRATÉGIA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 4.58,
+    "tipo": "amortizacao",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-29",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396747"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418023",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/reme11-amortizacao-de-r-1527-por-cota-e.html",
+   "video_url": "https://youtu.be/KDTmkG7OOTM?sub_confirmation=1"
+  },
+  "RBTS11": {
+   "nome": "RB TFO SITUS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "relatorio": {
+    "data_entrega": "2026-12-03",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1400768",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/HINVQVYc7Ow?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbts11-710-de-750-unidades-vendidas-e.html"
+  },
   "CLIN11": {
    "nome": "CLAVE ÍNDICES DE PREÇOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -1378,16 +1525,6 @@
    },
    "video_url": "https://youtu.be/SHXkGtciIzM?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/cnes11-prejuizo-de-r-7798-mil-em.html"
-  },
-  "HSRE11": {
-   "nome": "BTG PACTUAL RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "relatorio": {
-    "data_entrega": "2026-12-02",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399249",
-    "competencia": "novembro/2026"
-   }
   },
   "CPLG11": {
    "nome": "CAPITÂNIA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -1452,6 +1589,25 @@
    "video_url": "https://youtu.be/gEkUXUvME4c?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/cpsh11-prejuizo-de-r-111-milhoes-e.html"
   },
+  "VCJR11": {
+   "nome": "VECTIS JUROS REAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "provento": {
+    "valor": 2.43167674,
+    "tipo": "amortizacao",
+    "data_com": "2026-12-02",
+    "data_pagamento": "2026-12-10",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398781"
+   },
+   "relatorio": {
+    "data_entrega": "2026-11-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1390425",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/r-KpdjXRNa0?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/vcjr11-ultimo-relatorio-r-082-por-cota.html"
+  },
   "CPTR11": {
    "nome": "CAPITANIA AGRO STRATEGIES - FIAGRO-IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FIAGRO",
@@ -1472,6 +1628,48 @@
    },
    "video_url": "https://youtu.be/6sHpfeC_2q4?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/cptr11-r-0100-por-cota-caixa-de-23-e.html"
+  },
+  "CPTS11": {
+   "nome": "CAPITÂNIA SECURITIES II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 6.93,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.09,
+    "tipo": "rendimento",
+    "data_com": "2026-12-14",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410856"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-01",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398424",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/SQ5zMC2xHSY?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/cpts11-r-009-por-cota-cota-158-abaixo.html"
+  },
+  "CPUR11": {
+   "nome": "CAPITÂNIA HBC RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 10.16,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.05779259,
+    "tipo": "rendimento",
+    "data_com": "2026-12-14",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1413548"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419321",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/qF4hAsq7jYM?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/cpur11-r-0058-por-cota-e-venda-de-tres.html"
   },
   "CRFF11": {
    "nome": "CAIXA RIO BRAVO FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIÁRIO II RESPONSABILIDADE LIMITADA",
@@ -1508,19 +1706,36 @@
    "video_url": "https://youtu.be/wk1zZHqZVsE?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/ctxt11-sem-rendimento-imovel-100-vago-e-2.html"
   },
-  "AAGR11": {
-   "nome": "ASSET BANK AGRONEGÓCIOS FIAGRO - DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+  "QTZD11": {
+   "nome": "QUARTZO REAL ESTATE DEVELOPMENT MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE L",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "relatorio": {
+    "data_entrega": "2026-12-08",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1405357",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/2KlkgM5OTPw?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/qtzd11-taua-vende-r-25-milhoes-e-cota.html"
+  },
+  "JGPX11": {
+   "nome": "JGP CRÉDITO FI NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO IMOBILIÁRIO DE RESP LIMITADA",
    "tipo": "FIAGRO",
    "banner": "fiagro",
-   "fechamento": 91.53,
-   "data_fechamento": "2026-11-27",
    "provento": {
-    "valor": 1.250261,
+    "valor": 1.0,
     "tipo": "rendimento",
-    "data_com": "2026-12-08",
-    "data_pagamento": "2026-12-15",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1404287"
-   }
+    "data_com": "2026-10-30",
+    "data_pagamento": "2026-11-16",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1365701"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418892",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/jgpx11-r-100-por-cota-acima-do.html",
+   "video_url": "https://youtu.be/cz83M4eHfvg?sub_confirmation=1"
   },
   "CXAG11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO CAIXA AGÊNCIAS - RESPONSABILIDADE LIMITADA",
@@ -1542,6 +1757,25 @@
    },
    "video_url": "https://youtu.be/mE9YehPp4nc?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/cxag11-r-075-por-cota-e-fim-do-formador.html"
+  },
+  "RBLG11": {
+   "nome": "RB LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.11,
+    "tipo": "rendimento",
+    "data_com": "2026-12-01",
+    "data_pagamento": "2026-12-08",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398770"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418487",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/rblg11-r-013-por-cota-e-venda-do-ativo.html",
+   "video_url": "https://youtu.be/xv2NfzdTXDQ?sub_confirmation=1"
   },
   "CXCE11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO CAIXA CEDAE RESPONSABILIDADE LIMITADA",
@@ -1606,6 +1840,18 @@
    "video_url": "https://youtu.be/X_ifjPd78MU?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/cxco11-100-locado-caixa-r-075-por-cota.html"
   },
+  "NAVT11": {
+   "nome": "VINCI IMOBILIÁRIO TOTAL RETURN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416388",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/VPnLRl96me8?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/navt11-r-085-por-cota-venda-de-hglg11-e.html"
+  },
   "CXTL11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIARIO CAIXA SEQ LOGISTICA RENDA RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -1640,60 +1886,6 @@
    },
    "video_url": "https://youtu.be/bMv0a_gsp68?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/cycr11-r-011-por-cota-28-cris-e.html"
-  },
-  "CENU11": {
-   "nome": "CENU - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "lajes",
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416361",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/cenu11-sem-rendimento-no-mes-e-obra-de.html",
-   "video_url": "https://youtu.be/-t0GGkQ_m7k?sub_confirmation=1"
-  },
-  "ARXD11": {
-   "nome": "ARX DOVER RECEBÍVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 6.62,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.09,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397379"
-   },
-   "relatorio": {
-    "data_entrega": "2026-11-06",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1371313",
-    "competencia": "agosto/2026"
-   },
-   "video_url": "https://youtu.be/7W2DxeMeqgk?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/arxd11-r-009-por-cota-com-reserva-e.html"
-  },
-  "BMLC11": {
-   "nome": "BM BRASCAN LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "lajes",
-   "fechamento": 100.04,
-   "data_fechamento": "2026-11-26",
-   "provento": {
-    "valor": 0.8,
-    "tipo": "rendimento",
-    "data_com": "2026-12-07",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403403"
-   },
-   "relatorio": {
-    "data_entrega": "2026-11-09",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1373175",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/26pKQDPs1vY?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/bmlc11-r-079-por-cota-e-quatro-andares.html"
   },
   "CYLD11": {
    "nome": "CYRELA DESENVOLVIMENTO LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -1734,6 +1926,37 @@
    },
    "video_url": "https://youtu.be/J8yDDx8yjx8?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/damt11-lucro-de-r-196-milhao-e-despesas.html"
+  },
+  "TRCO11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO TORRE RIO CLARO OFFICES - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "relatorio": {
+    "data_entrega": "2026-12-16",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414528",
+    "competencia": "dezembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/trco11-torre-100-ocupada-contrato-ate.html",
+   "video_url": "https://youtu.be/K0PRV2CYyig?sub_confirmation=1"
+  },
+  "KEVE11": {
+   "nome": "EVEN II KINEA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 81.24521997,
+    "tipo": "amortizacao",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397431"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419250",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/keve11-92-das-unidades-vendidas-e-r.html",
+   "video_url": "https://youtu.be/DIJHrIhHWEU?sub_confirmation=1"
   },
   "DAYM11": {
    "nome": "DAYCOVAL REAL ESTATE MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
@@ -1840,6 +2063,61 @@
    "video_url": "https://youtu.be/dZA_n6Q8WF8?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/dvff11-r-0065-por-cota-e-dois-descontos.html"
   },
+  "VJFD11": {
+   "nome": "JFDCAM - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.88,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396575"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-17",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414854",
+    "competencia": "outubro/2026"
+   }
+  },
+  "BGRB11": {
+   "nome": "BGR B32 FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+   "tipo": "FII",
+   "banner": "lajes",
+   "provento": {
+    "valor": 0.35,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-07",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397138"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-02",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399607",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/DnhAjivJ8v0?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/bgrb11-rendimento-de-r-035-por-cota-e.html"
+  },
+  "JPPA11": {
+   "nome": "RIO BRAVO RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "provento": {
+    "valor": 1.2,
+    "tipo": "rendimento",
+    "data_com": "2026-10-30",
+    "data_pagamento": "2026-11-16",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1365620"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416453",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/--AvXwOwbd0?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/10/jppa11-r-120-por-cota-resultado-de-r.html"
+  },
   "EDFO11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO EDIFÍCIO OURINVEST - RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -1882,141 +2160,6 @@
    "video_url": "https://youtu.be/lsKdSne2eSc?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/10/edga11-ocupacao-sobe-para-7737-e.html"
   },
-  "RZNE11": {
-   "nome": "CLASSE ÚNICA DO RIZA NERO FIAGRO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FIAGRO",
-   "banner": "fiagro",
-   "provento": {
-    "valor": 0.99440496,
-    "tipo": "amortizacao",
-    "data_com": "2026-12-16",
-    "data_pagamento": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414471"
-   }
-  },
-  "RBRK11": {
-   "nome": "PATRIA PRIME OFFICES - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "lajes",
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416358",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbrk11-resultado-de-r-020-por-cota-sem.html",
-   "video_url": "https://youtu.be/QwU4QBWHngc?sub_confirmation=1"
-  },
-  "IDUA11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO DE UNIDADES AUTÔNOMAS IV",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.05089985,
-    "tipo": "rendimento",
-    "data_com": "2026-12-21",
-    "data_pagamento": "2026-12-30",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1417540"
-   }
-  },
-  "VVCO11": {
-   "nome": "V2 EDIFÍCIOS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "lajes",
-   "fechamento": 9.01,
-   "data_fechamento": "2026-11-27",
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418878",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/vvco11-prejuizo-de-r-943-milhoes-e.html",
-   "video_url": "https://youtu.be/ujAzVj3Fsb8?sub_confirmation=1"
-  },
-  "OXRL11": {
-   "nome": "OXIGÊNIO 2 FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.869719,
-    "tipo": "rendimento",
-    "data_com": "2026-12-04",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402043"
-   }
-  },
-  "REME11": {
-   "nome": "RB MULTIESTRATÉGIA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 4.58,
-    "tipo": "amortizacao",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-29",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396747"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418023",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/reme11-amortizacao-de-r-1527-por-cota-e.html",
-   "video_url": "https://youtu.be/KDTmkG7OOTM?sub_confirmation=1"
-  },
-  "RBTS11": {
-   "nome": "RB TFO SITUS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "relatorio": {
-    "data_entrega": "2026-12-03",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1400768",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/HINVQVYc7Ow?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbts11-710-de-750-unidades-vendidas-e.html"
-  },
-  "CPTS11": {
-   "nome": "CAPITÂNIA SECURITIES II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 6.93,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.09,
-    "tipo": "rendimento",
-    "data_com": "2026-12-14",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410856"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-01",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398424",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/SQ5zMC2xHSY?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/cpts11-r-009-por-cota-cota-158-abaixo.html"
-  },
-  "CPUR11": {
-   "nome": "CAPITÂNIA HBC RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 10.16,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.05779259,
-    "tipo": "rendimento",
-    "data_com": "2026-12-14",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1413548"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419321",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/qF4hAsq7jYM?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/cpur11-r-0058-por-cota-e-venda-de-tres.html"
-  },
   "EGDB11": {
    "nome": "FII DE DESENVOLVIMENTO DE ESCRITÓRIOS BOUTIQUE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -2031,74 +2174,24 @@
    "video_url": "https://youtu.be/QO6jwuszia0?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/egdb11-obra-do-marica-em-457-e.html"
   },
-  "VCJR11": {
-   "nome": "VECTIS JUROS REAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "RPRI11": {
+   "nome": "RBR PREMIUM RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
    "banner": "papel",
    "provento": {
-    "valor": 2.43167674,
+    "valor": 4.0990535,
     "tipo": "amortizacao",
     "data_com": "2026-12-02",
     "data_pagamento": "2026-12-10",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398781"
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398786"
    },
    "relatorio": {
-    "data_entrega": "2026-11-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1390425",
+    "data_entrega": "2026-11-24",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1390497",
     "competencia": "outubro/2026"
    },
-   "video_url": "https://youtu.be/r-KpdjXRNa0?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/vcjr11-ultimo-relatorio-r-082-por-cota.html"
-  },
-  "QTZD11": {
-   "nome": "QUARTZO REAL ESTATE DEVELOPMENT MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE L",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "relatorio": {
-    "data_entrega": "2026-12-08",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1405357",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/2KlkgM5OTPw?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/qtzd11-taua-vende-r-25-milhoes-e-cota.html"
-  },
-  "JGPX11": {
-   "nome": "JGP CRÉDITO FI NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO IMOBILIÁRIO DE RESP LIMITADA",
-   "tipo": "FIAGRO",
-   "banner": "fiagro",
-   "provento": {
-    "valor": 1.0,
-    "tipo": "rendimento",
-    "data_com": "2026-10-30",
-    "data_pagamento": "2026-11-16",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1365701"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418892",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/jgpx11-r-100-por-cota-acima-do.html",
-   "video_url": "https://youtu.be/cz83M4eHfvg?sub_confirmation=1"
-  },
-  "RBLG11": {
-   "nome": "RB LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.11,
-    "tipo": "rendimento",
-    "data_com": "2026-12-01",
-    "data_pagamento": "2026-12-08",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398770"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418487",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/rblg11-r-013-por-cota-e-venda-do-ativo.html",
-   "video_url": "https://youtu.be/xv2NfzdTXDQ?sub_confirmation=1"
+   "video_url": "https://youtu.be/7tQNoi6B520?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rpri11-ultimo-relatorio-liquidacao-no.html"
   },
   "EIRA11": {
    "nome": "AROEIRA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -2155,6 +2248,37 @@
    },
    "video_url": "https://youtu.be/R9qc2xcXb6k?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/eqir11-r-010-por-cota-e-reserva-de-r.html"
+  },
+  "KNPR11": {
+   "nome": "KINEA PREMIUM PROPERTIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "fundo_de_fundos",
+   "provento": {
+    "valor": 28.0,
+    "tipo": "amortizacao",
+    "data_com": "2026-11-04",
+    "data_pagamento": "2026-11-10",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1368173"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-15",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1413440",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/knpr11-em-liquidacao-865-em-caixa-e.html",
+   "video_url": "https://youtu.be/rxnjB7MhjoQ?sub_confirmation=1"
+  },
+  "AURB11": {
+   "nome": "ALIANZA URBAN HUB RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "provento": {
+    "valor": 0.4,
+    "tipo": "rendimento",
+    "data_com": "2026-12-11",
+    "data_pagamento": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408638"
+   }
   },
   "EURO11": {
    "nome": "FII EUROPAR Responsabilidade Limitada",
@@ -2218,123 +2342,6 @@
    },
    "video_url": "https://youtu.be/y6Tu_rIbIk8?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/faed11-r-171-por-cota-100-ocupado-e.html"
-  },
-  "NAVT11": {
-   "nome": "VINCI IMOBILIÁRIO TOTAL RETURN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416388",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/VPnLRl96me8?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/navt11-r-085-por-cota-venda-de-hglg11-e.html"
-  },
-  "TRCO11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO TORRE RIO CLARO OFFICES - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "lajes",
-   "relatorio": {
-    "data_entrega": "2026-12-16",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414528",
-    "competencia": "dezembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/trco11-torre-100-ocupada-contrato-ate.html",
-   "video_url": "https://youtu.be/K0PRV2CYyig?sub_confirmation=1"
-  },
-  "KEVE11": {
-   "nome": "EVEN II KINEA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 81.24521997,
-    "tipo": "amortizacao",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397431"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419250",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/keve11-92-das-unidades-vendidas-e-r.html",
-   "video_url": "https://youtu.be/DIJHrIhHWEU?sub_confirmation=1"
-  },
-  "VJFD11": {
-   "nome": "JFDCAM - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.88,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396575"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-17",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414854",
-    "competencia": "outubro/2026"
-   }
-  },
-  "BGRB11": {
-   "nome": "BGR B32 FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "tipo": "FII",
-   "banner": "lajes",
-   "provento": {
-    "valor": 0.35,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397138"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-02",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399607",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/DnhAjivJ8v0?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/bgrb11-rendimento-de-r-035-por-cota-e.html"
-  },
-  "JPPA11": {
-   "nome": "RIO BRAVO RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "provento": {
-    "valor": 1.2,
-    "tipo": "rendimento",
-    "data_com": "2026-10-30",
-    "data_pagamento": "2026-11-16",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1365620"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416453",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/--AvXwOwbd0?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/10/jppa11-r-120-por-cota-resultado-de-r.html"
-  },
-  "RPRI11": {
-   "nome": "RBR PREMIUM RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "provento": {
-    "valor": 4.0990535,
-    "tipo": "amortizacao",
-    "data_com": "2026-12-02",
-    "data_pagamento": "2026-12-10",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398786"
-   },
-   "relatorio": {
-    "data_entrega": "2026-11-24",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1390497",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/7tQNoi6B520?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rpri11-ultimo-relatorio-liquidacao-no.html"
   },
   "FAMB11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII EDIFÍCIO ALMIRANTE BARROSO RESPONSABILIDADE LIMITADA",
@@ -2471,65 +2478,6 @@
    "analise_url": "https://www.analisandofiis.com.br/2026/10/fisc11-distribuicao-sobe-mas.html",
    "video_url": "https://youtu.be/PIhnhrjcQJo?sub_confirmation=1"
   },
-  "KNPR11": {
-   "nome": "KINEA PREMIUM PROPERTIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "fundo_de_fundos",
-   "provento": {
-    "valor": 28.0,
-    "tipo": "amortizacao",
-    "data_com": "2026-11-04",
-    "data_pagamento": "2026-11-10",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1368173"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-15",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1413440",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/knpr11-em-liquidacao-865-em-caixa-e.html",
-   "video_url": "https://youtu.be/rxnjB7MhjoQ?sub_confirmation=1"
-  },
-  "AURB11": {
-   "nome": "ALIANZA URBAN HUB RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "provento": {
-    "valor": 0.4,
-    "tipo": "rendimento",
-    "data_com": "2026-12-11",
-    "data_pagamento": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408638"
-   }
-  },
-  "FIVN11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VIDA NOVA - FII - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "shopping",
-   "fechamento": 2.31,
-   "data_fechamento": "2026-11-27"
-  },
-  "FLCR11": {
-   "nome": "FARIA LIMA CAPITAL RECEBÍVEIS IMOBILIÁRIOS I - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LI",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 90.1,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 1.05,
-    "tipo": "rendimento",
-    "data_com": "2026-12-07",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403069"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-04",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402481",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/yC1K3lMvKG8?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/flcr11-r-105-por-cota-e-cri-manhattan.html"
-  },
   "FLMA11": {
    "nome": "FII CONTINENTAL SQUARE FARIA LIMA - RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -2614,6 +2562,34 @@
    "video_url": "https://youtu.be/MYOU400aXss?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/ftca11-r-008-por-cota-com-reservas-e.html"
   },
+  "FIVN11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VIDA NOVA - FII - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "shopping",
+   "fechamento": 2.31,
+   "data_fechamento": "2026-11-27"
+  },
+  "FLCR11": {
+   "nome": "FARIA LIMA CAPITAL RECEBÍVEIS IMOBILIÁRIOS I - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LI",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 90.1,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 1.05,
+    "tipo": "rendimento",
+    "data_com": "2026-12-07",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403069"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-04",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1402481",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/yC1K3lMvKG8?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/flcr11-r-105-por-cota-e-cri-manhattan.html"
+  },
   "FVPQ11": {
    "nome": "VIA PARQUE SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -2634,6 +2610,27 @@
    },
    "video_url": "https://youtu.be/696MdgyQLuY?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/fvpq11-rendimento-de-r-025-por-cota-e.html"
+  },
+  "GAME11": {
+   "nome": "GUARDIAN MULTIESTRATÉGIA IMOBILIÁRIA I FII DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 8.5,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-12-09",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1406145"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418898",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/C3V0yldDLAU?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/game11-dividendo-de-r-0100-e-tres-cris.html"
   },
   "AZPL11": {
    "nome": "AZ QUEST PANORAMA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -2676,6 +2673,48 @@
    },
    "video_url": "https://youtu.be/KvLjO4VlKKw?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/craa11-resultado-de-r-142-por-cota-e.html"
+  },
+  "GARE11": {
+   "nome": "GUARDIAN REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 8.29,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.083,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-07",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397401"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416486",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/MvHb80Kvcww?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/gare11-vende-r-7917-milhoes-ao-riza-e.html"
+  },
+  "GCRI11": {
+   "nome": "GALAPAGOS RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 62.09,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.85,
+    "tipo": "rendimento",
+    "data_com": "2026-12-11",
+    "data_pagamento": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408502"
+   },
+   "relatorio": {
+    "data_entrega": "2026-11-30",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1395555",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/YSqmeYr3tEs?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/gcri11-r-085-por-cota-resultado-de-r.html"
   },
   "BLCA11": {
    "nome": "CATUAÍ VBI TRIPLE A FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -2740,6 +2779,41 @@
    "video_url": "https://youtu.be/4tAGKQhZLqs?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/fiib11-r-350-por-cota-ocupacao-de-9272.html"
   },
+  "GGRC11": {
+   "nome": "ZAGROS RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 8.58,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-12-01",
+    "data_pagamento": "2026-12-08",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398820"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1411649",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/8haaerGI8P0?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/ggrc11-conclusao-da-venda-de-10-imoveis.html"
+  },
+  "GLCR11": {
+   "nome": "GALAPAGOS HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 93.47,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.8,
+    "tipo": "rendimento",
+    "data_com": "2026-12-14",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410872"
+   }
+  },
   "FYTO11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII FYTO RECEBÍVEIS IMOBILIÁRIOS RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -2776,104 +2850,6 @@
    },
    "analise_url": "https://www.analisandofiis.com.br/2026/10/fzda11-o-fiagro-que-e-dono-de-uma-unica.html",
    "video_url": "https://youtu.be/0HulyALGMQE?sub_confirmation=1"
-  },
-  "GAME11": {
-   "nome": "GUARDIAN MULTIESTRATÉGIA IMOBILIÁRIA I FII DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 8.5,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-12-09",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1406145"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418898",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/C3V0yldDLAU?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/game11-dividendo-de-r-0100-e-tres-cris.html"
-  },
-  "GARE11": {
-   "nome": "GUARDIAN REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 8.29,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.083,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397401"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416486",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/MvHb80Kvcww?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/gare11-vende-r-7917-milhoes-ao-riza-e.html"
-  },
-  "GCRI11": {
-   "nome": "GALAPAGOS RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 62.09,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.85,
-    "tipo": "rendimento",
-    "data_com": "2026-12-11",
-    "data_pagamento": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408502"
-   },
-   "relatorio": {
-    "data_entrega": "2026-11-30",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1395555",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/YSqmeYr3tEs?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/gcri11-r-085-por-cota-resultado-de-r.html"
-  },
-  "GGRC11": {
-   "nome": "ZAGROS RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 8.58,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-12-01",
-    "data_pagamento": "2026-12-08",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1398820"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1411649",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/8haaerGI8P0?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/ggrc11-conclusao-da-venda-de-10-imoveis.html"
-  },
-  "GLCR11": {
-   "nome": "GALAPAGOS HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 93.47,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.8,
-    "tipo": "rendimento",
-    "data_com": "2026-12-14",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410872"
-   }
   },
   "GRUL11": {
    "nome": "ICATU VANGUARDA GRU  LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -2916,6 +2892,27 @@
    },
    "video_url": "https://youtu.be/5SiKEV5iqJk?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/grwa11-r-010-por-cota-1666-em-caixa-e.html"
+  },
+  "GSFI11": {
+   "nome": "GENERAL SHOPPING E OUTLETS DO BRASIL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "shopping",
+   "fechamento": 11.4,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.11,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-15",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396332"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-24",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420928",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/_LqHGXFlbC8?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/gsfi11-r-011-por-cota-e-divida-de-503.html"
   },
   "GTWR11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GREEN TOWERS RESPONSABILIDADE LIMITADA",
@@ -2991,8 +2988,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419631",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/habt11-r-092-por-cota-distribuidos-e.html",
-   "video_url": "https://youtu.be/wcO8NQgdgc8?sub_confirmation=1"
+   "video_url": "https://youtu.be/a3P0ShE-VxQ?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/habt11-r-095-por-cota-resultado-de-r.html"
   },
   "HBCR11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO HBC RENDA URBANA",
@@ -3186,90 +3183,6 @@
    "video_url": "https://youtu.be/30SttgeFyVg?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/hgre11-compra-de-seis-imoveis-por-r.html"
   },
-  "GCRA11": {
-   "nome": "GALAPAGOS RECEBÍVEIS DO AGRONEGÓCIO - FIAGRO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FIAGRO",
-   "banner": "fiagro",
-   "fechamento": 44.9,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.65,
-    "tipo": "rendimento",
-    "data_com": "2026-12-07",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403283"
-   },
-   "relatorio": {
-    "data_entrega": "2026-11-27",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1393930",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/eSgrPc5-a9U?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/gcra11-r-068-por-cota-reserva-de-r-039.html"
-  },
-  "HGBL11": {
-   "nome": "HEDGE BRASIL LOGÍSTICO INDUSTRIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 9.0,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.072,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397387"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416338",
-    "competencia": "dezembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/hgbl11-resultado-de-r-0093-por-cota-e.html",
-   "video_url": "https://youtu.be/H747VLpaHFo?sub_confirmation=1"
-  },
-  "HGBS11": {
-   "nome": "HEDGE BRASIL SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "shopping",
-   "fechamento": 17.81,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.17,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397388"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416398",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/BesLVxl4Pc4?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/hgbs11-r-0170-por-cota-e-453-do.html"
-  },
-  "GSFI11": {
-   "nome": "GENERAL SHOPPING E OUTLETS DO BRASIL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "shopping",
-   "fechamento": 11.4,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.11,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-15",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396332"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-24",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420928",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/gsfi11-primeiro-rendimento-de-r-011-por.html",
-   "video_url": "https://youtu.be/s9K9HjnBLbI?sub_confirmation=1"
-  },
   "HGRU11": {
    "nome": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -3333,40 +3246,68 @@
    "video_url": "https://youtu.be/VBpxcJdRiOI?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/hlog11-100-ocupado-rendimento-de-r-0072.html"
   },
-  "EGAF11": {
-   "nome": "ECOAGRO I FIAGRO- RESPONSABILIDADE LIMITADA",
+  "GCRA11": {
+   "nome": "GALAPAGOS RECEBÍVEIS DO AGRONEGÓCIO - FIAGRO - RESPONSABILIDADE LIMITADA",
    "tipo": "FIAGRO",
    "banner": "fiagro",
-   "fechamento": 72.72,
+   "fechamento": 44.9,
    "data_fechamento": "2026-11-27",
    "provento": {
-    "valor": 1.13,
+    "valor": 0.65,
     "tipo": "rendimento",
-    "data_com": "2026-12-02",
-    "data_pagamento": "2026-12-09",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399769"
+    "data_com": "2026-12-07",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403283"
    },
    "relatorio": {
-    "data_entrega": "2026-12-24",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420657",
-    "competencia": "novembro/2026"
+    "data_entrega": "2026-11-27",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1393930",
+    "competencia": "outubro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/egaf11-retorno-de-083-abaixo-do-cdi-e.html",
-   "video_url": "https://youtu.be/mJAC_Bmotdc?sub_confirmation=1"
+   "video_url": "https://youtu.be/eSgrPc5-a9U?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/11/gcra11-r-068-por-cota-reserva-de-r-039.html"
   },
-  "HOFC11": {
-   "nome": "HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+  "HGBL11": {
+   "nome": "HEDGE BRASIL LOGÍSTICO INDUSTRIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
-   "banner": "lajes",
-   "fechamento": 31.8,
+   "banner": "imobiliario",
+   "fechamento": 9.0,
    "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.072,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397387"
+   },
    "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418958",
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416338",
+    "competencia": "dezembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/hgbl11-resultado-de-r-0093-por-cota-e.html",
+   "video_url": "https://youtu.be/H747VLpaHFo?sub_confirmation=1"
+  },
+  "HGBS11": {
+   "nome": "HEDGE BRASIL SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "shopping",
+   "fechamento": 17.81,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.17,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397388"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416398",
     "competencia": "novembro/2026"
    },
-   "video_url": "https://youtu.be/ZAV73MIAiVU?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/hofc11-resultado-de-r-093-por-cota-mas.html"
+   "video_url": "https://youtu.be/BesLVxl4Pc4?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/hgbs11-r-0170-por-cota-e-453-do.html"
   },
   "HPDP11": {
    "nome": "HEDGE SHOPPING PARQUE DOM PEDRO FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
@@ -3389,6 +3330,41 @@
    "analise_url": "https://www.analisandofiis.com.br/2026/11/hpdp11-paga-r-061-por-cota-e-recebe.html",
    "video_url": "https://youtu.be/i0SJtllNPkk?sub_confirmation=1"
   },
+  "EGAF11": {
+   "nome": "ECOAGRO I FIAGRO- RESPONSABILIDADE LIMITADA",
+   "tipo": "FIAGRO",
+   "banner": "fiagro",
+   "fechamento": 72.72,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 1.13,
+    "tipo": "rendimento",
+    "data_com": "2026-12-02",
+    "data_pagamento": "2026-12-09",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399769"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-24",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420657",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/3nfOPQ7uOOc?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/egaf11-retorno-de-083-abaixo-do-cdi-e.html"
+  },
+  "HOFC11": {
+   "nome": "HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "lajes",
+   "fechamento": 31.8,
+   "data_fechamento": "2026-11-27",
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418958",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/ZAV73MIAiVU?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/hofc11-resultado-de-r-093-por-cota-mas.html"
+  },
   "HREC11": {
    "nome": "HEDGE RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -3407,8 +3383,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418950",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/hrec11-r-010-por-cota-e-cris-thera-e.html",
-   "video_url": "https://youtu.be/MQPNv686XDs?sub_confirmation=1"
+   "video_url": "https://youtu.be/vWA6NJiQaEQ?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/hrec11-r-010-por-cota-thera-amortizado.html"
   },
   "HSAF11": {
    "nome": "HSI ATIVOS FINANCEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESP LIMITADA",
@@ -3452,26 +3428,26 @@
    "video_url": "https://youtu.be/dwSwTT2JBNw?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/hslg11-r-065-por-cota-e-casas-bahia.html"
   },
-  "HTMX11": {
-   "nome": "HOTEL MAXINVEST FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+  "HSML11": {
+   "nome": "HSI MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 134.5,
+   "banner": "shopping",
+   "fechamento": 83.61,
    "data_fechamento": "2026-11-27",
    "provento": {
-    "valor": 1.2,
+    "valor": 0.75,
     "tipo": "rendimento",
     "data_com": "2026-11-30",
     "data_pagamento": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396957"
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397171"
    },
    "relatorio": {
-    "data_entrega": "2026-12-01",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1399066",
-    "competencia": "novembro/2026"
+    "data_entrega": "2026-12-07",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403622",
+    "competencia": "dezembro/2026"
    },
-   "video_url": "https://youtu.be/woZfPVlKagQ?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/htmx11-r-120-por-cota-e-648-unidades.html"
+   "video_url": "https://youtu.be/UDfgmdC1--4?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/hsml11-r-075-por-cota-com-resultado-de.html"
   },
   "HUCG11": {
    "nome": "Fundo de Investimento Imobiliário Hospital Unimed Campina Grande Responsabilidade Limitada",
@@ -3547,8 +3523,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420433",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/iagr11-venda-cancelada-no-cra-castilhos.html",
-   "video_url": "https://youtu.be/z0VefZx_-Eg?sub_confirmation=1"
+   "video_url": "https://youtu.be/AYFvwi2RiYE?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/iagr11-prejuizo-de-r-39-mil-e-posse.html"
   },
   "IBBP11": {
    "nome": "INVISTA BRAZILIAN BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIÁRIO",
@@ -3790,8 +3766,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420347",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/jccj11-r-177-por-cota-e-compra-de-612.html",
-   "video_url": "https://youtu.be/C4hiIFh7aC4?sub_confirmation=1"
+   "video_url": "https://youtu.be/m9x8q7EIcWU?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/jccj11-rendimento-cai-para-r-163-e.html"
   },
   "JFLL11": {
    "nome": "JFL LIVING FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -4262,6 +4238,48 @@
    "video_url": "https://youtu.be/wBlh6RHu30g?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/lsag11-incorporacao-pelo-rzag11-e-taxa.html"
   },
+  "MAGM11": {
+   "nome": "MAG MULT FII RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 9.99,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.115,
+    "tipo": "rendimento",
+    "data_com": "2026-12-10",
+    "data_pagamento": "2026-12-17",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1407151"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-11",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408124",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/aba7azToFa8?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/magm11-distribuicao-cai-para-r-0115-e.html"
+  },
+  "LVBI11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VBI LOGÍSTICO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 104.0,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 1.0,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-07",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397208"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-10",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1407883",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/_RRBQ1KGfks?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/lvbi11-incorporacao-ao-hglg-em-14-de.html"
+  },
   "LASC11": {
    "nome": "LEGATUS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -4303,47 +4321,40 @@
    },
    "analise_url": "https://www.analisandofiis.com.br/2026/12/ltox11-antigo-jgpx11-r-100-por-cota-e.html"
   },
-  "LVBI11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VBI LOGÍSTICO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 104.0,
+  "LAFI11": {
+   "nome": "LAVOURA I FIAGRO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FIAGRO",
+   "banner": "fiagro",
+   "fechamento": 125.0,
    "data_fechamento": "2026-11-27",
    "provento": {
-    "valor": 1.0,
+    "valor": 3.96,
+    "tipo": "rendimento",
+    "data_com": "2026-12-11",
+    "data_pagamento": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408652"
+   }
+  },
+  "MANA11": {
+   "nome": "MANATÍ CAPITAL HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 8.64,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.11,
     "tipo": "rendimento",
     "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397208"
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397404"
    },
    "relatorio": {
-    "data_entrega": "2026-12-10",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1407883",
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418404",
     "competencia": "novembro/2026"
    },
-   "video_url": "https://youtu.be/_RRBQ1KGfks?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/lvbi11-incorporacao-ao-hglg-em-14-de.html"
-  },
-  "MAGM11": {
-   "nome": "MAG MULT FII RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 9.99,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.115,
-    "tipo": "rendimento",
-    "data_com": "2026-12-10",
-    "data_pagamento": "2026-12-17",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1407151"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-11",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408124",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/aba7azToFa8?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/magm11-distribuicao-cai-para-r-0115-e.html"
+   "video_url": "https://youtu.be/6XGcz1H7Zb4?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/mana11-r-011-por-cota-e-correcao.html"
   },
   "MAXR11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII MAX RETAIL RESPONSABILIDADE LIMITADA",
@@ -4384,8 +4395,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419966",
     "competencia": "dezembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/mcci11-novo-cri-de-r-1450-milhoes-e-r.html",
-   "video_url": "https://youtu.be/FB9fNlDlfzI?sub_confirmation=1"
+   "video_url": "https://youtu.be/PI7F8wAZbMM?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/mcci11-r-111-de-resultado-r-100-pago-e.html"
   },
   "MCLO11": {
    "nome": "MAUÁ CAPITAL LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -4400,41 +4411,6 @@
     "data_pagamento": "2026-12-10",
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1400794"
    }
-  },
-  "LAFI11": {
-   "nome": "LAVOURA I FIAGRO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FIAGRO",
-   "banner": "fiagro",
-   "fechamento": 125.0,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 3.96,
-    "tipo": "rendimento",
-    "data_com": "2026-12-11",
-    "data_pagamento": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1408652"
-   }
-  },
-  "MANA11": {
-   "nome": "MANATÍ CAPITAL HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 8.64,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.11,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397404"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418404",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/6XGcz1H7Zb4?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/mana11-r-011-por-cota-e-correcao.html"
   },
   "MCRE11": {
    "nome": "MAUÁ CAPITAL REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -4618,48 +4594,6 @@
    "video_url": "https://youtu.be/LR5EqnQsSU8?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/11/nslu11-lucro-de-r-185-por-cota-e.html"
   },
-  "ONDA11": {
-   "nome": "ONDA INVEST MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 7.38,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-12-14",
-    "data_pagamento": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410866"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-16",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414320",
-    "competencia": "outubro/2026"
-   },
-   "video_url": "https://youtu.be/E5SC4LLhS3Q?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/onda11-r-009-por-cota-pagos-e-956-do.html"
-  },
-  "PCIP11": {
-   "nome": "PATRIA CRÉDITO IMOBILIÁRIO ÍNDICE DE PREÇOS FII - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 69.92,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 1.0,
-    "tipo": "rendimento",
-    "data_com": "2026-12-08",
-    "data_pagamento": "2026-12-15",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1404623"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418941",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/WpZTVNNc3Sk?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/pcip11-r-100-por-cota-3-fundos.html"
-  },
   "OIAG11": {
    "nome": "OURINVEST INNOVATION - FIAGRO RESPONSABILIDADE LIMITADA",
    "tipo": "FIAGRO",
@@ -4681,6 +4615,41 @@
    "video_url": "https://youtu.be/1pIVLwzbrZA?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/oiag11-distribui-r-0100-por-cota-e.html"
   },
+  "ONDA11": {
+   "nome": "ONDA INVEST MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 7.38,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-12-14",
+    "data_pagamento": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1410866"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-16",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414320",
+    "competencia": "outubro/2026"
+   },
+   "video_url": "https://youtu.be/E5SC4LLhS3Q?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/onda11-r-009-por-cota-pagos-e-956-do.html"
+  },
+  "KNRE11": {
+   "nome": "KINEA II REAL ESTATE EQUITY FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 0.19,
+   "data_fechamento": "2026-11-27",
+   "relatorio": {
+    "data_entrega": "2026-12-18",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1415718",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/EXjzCNk-4sA?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/knre11-fundo-em-desinvestimento-prazo.html"
+  },
   "PATC11": {
    "nome": "PÁTRIA EDIFÍCIOS CORPORATIVOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -4701,6 +4670,27 @@
    },
    "video_url": "https://youtu.be/ZndpSNUgwk4?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/patc11-r-009-por-cota-e-consolidacao.html"
+  },
+  "PCIP11": {
+   "nome": "PATRIA CRÉDITO IMOBILIÁRIO ÍNDICE DE PREÇOS FII - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 69.92,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 1.0,
+    "tipo": "rendimento",
+    "data_com": "2026-12-08",
+    "data_pagamento": "2026-12-15",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1404623"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418941",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/WpZTVNNc3Sk?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/pcip11-r-100-por-cota-3-fundos.html"
   },
   "PLAG11": {
    "nome": "PATRIA LOGÍSTICA AGRO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -4785,20 +4775,6 @@
    },
    "video_url": "https://youtu.be/W5yoMn7yfbQ?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/pmll11-r-100-por-cota-contra-r-090-de.html"
-  },
-  "KNRE11": {
-   "nome": "KINEA II REAL ESTATE EQUITY FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 0.19,
-   "data_fechamento": "2026-11-27",
-   "relatorio": {
-    "data_entrega": "2026-12-18",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1415718",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/EXjzCNk-4sA?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/knre11-fundo-em-desinvestimento-prazo.html"
   },
   "PORD11": {
    "nome": "POLO CRÉDITO IMOBILIÁRIO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
@@ -4993,8 +4969,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420933",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbhy11-r-090-por-cota-e-tres-creditos.html",
-   "video_url": "https://youtu.be/DCDNitXBpzc?sub_confirmation=1"
+   "video_url": "https://youtu.be/2o3slRfpZWM?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbhy11-r-088-por-cota-reserva-zerada-e.html"
   },
   "RBIC11": {
    "nome": "RIO BRAVO RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
@@ -5034,8 +5010,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420388",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbir11-848-vendido-cota-de-r-6991-e.html",
-   "video_url": "https://youtu.be/3gA7HQ3PoxA?sub_confirmation=1"
+   "video_url": "https://youtu.be/SNu71OFY_UU?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rbir11-sem-pagamento-no-mes-obra-do.html"
   },
   "RBOP11": {
    "nome": "RIO BRAVO OPORTUNIDADES IMOBILIÁRIAS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
@@ -5247,6 +5223,27 @@
    "video_url": "https://youtu.be/fsId2T0LQ9Y?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/recm11-r-00824-por-cota-recompra-de.html"
   },
+  "RECD11": {
+   "nome": "REC FUNDO DE CRI COTAS AMORTIZÁVEIS - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 5.55,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1616,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396717"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-07",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403727",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/eP5tfXdIw1w?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/recd11-r-01616-por-cota-e-cri-sao.html"
+  },
   "RECR11": {
    "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII REC RECEBÍVEIS IMOBILIÁRIOS - RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -5368,29 +5365,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420387",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/rspd11-860-vendido-cota-de-r-69204-e.html",
-   "video_url": "https://youtu.be/BjhTmMrVm0g?sub_confirmation=1"
-  },
-  "RECD11": {
-   "nome": "REC FUNDO DE CRI COTAS AMORTIZÁVEIS - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 5.55,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1616,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1396717"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-07",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403727",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/eP5tfXdIw1w?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/recd11-r-01616-por-cota-e-cri-sao.html"
+   "video_url": "https://youtu.be/KiCVcFdQH4c?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/rspd11-868-vendido-e-sem-pagamento-em.html"
   },
   "RURA11": {
    "nome": "ITAÚ ASSET RURAL FIAGRO RESPONSABILIDADE LIMITADA",
@@ -5669,8 +5645,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420359",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/snci11-r-100-por-cota-e-alavancagem.html",
-   "video_url": "https://youtu.be/0zuZ42YL-so?sub_confirmation=1"
+   "video_url": "https://youtu.be/mKnKuQLfeUs?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/snci11-resultado-de-r-148-por-cota-e.html"
   },
   "SNEL11": {
    "nome": "SUNO ENERGIAS LIMPAS FUNDO DE INVESTIMENTO IMOBILIÁRIO IS RESPONSABILIDADE LIMITADA",
@@ -5692,48 +5668,6 @@
    },
    "video_url": "https://youtu.be/ADd07qffEOg?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/snel11-r-010-por-cota-e-32-dos-ativos.html"
-  },
-  "SNFZ11": {
-   "nome": "SUNO FAZENDAS FIAGRO RESPONSABILIDADE LIMITADA",
-   "tipo": "FIAGRO",
-   "banner": "fiagro",
-   "fechamento": 9.09,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-12-15",
-    "data_pagamento": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1413287"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419358",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/qWAOAuuUQhA?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/snfz11-r-010-por-cota-18319-cotistas-e.html"
-  },
-  "SNME11": {
-   "nome": "SUNO MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 8.69,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-12-15",
-    "data_pagamento": "2026-12-28",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1411928"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419260",
-    "competencia": "novembro/2025"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/snme11-r-010-por-cota-e-consolidacao.html",
-   "video_url": "https://youtu.be/rXmXioisxuo?sub_confirmation=1"
   },
   "RBRS11": {
    "nome": "RIO BRAVO RENDA RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
@@ -5776,6 +5710,48 @@
    },
    "video_url": "https://youtu.be/IWzvsh_xQzk?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/seqr11-atento-regulariza-debitos-e.html"
+  },
+  "SNFZ11": {
+   "nome": "SUNO FAZENDAS FIAGRO RESPONSABILIDADE LIMITADA",
+   "tipo": "FIAGRO",
+   "banner": "fiagro",
+   "fechamento": 9.09,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-12-15",
+    "data_pagamento": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1413287"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419358",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/qWAOAuuUQhA?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/snfz11-r-010-por-cota-18319-cotistas-e.html"
+  },
+  "SNME11": {
+   "nome": "SUNO MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 8.69,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-12-15",
+    "data_pagamento": "2026-12-28",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1411928"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419260",
+    "competencia": "novembro/2025"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/snme11-r-010-por-cota-e-consolidacao.html",
+   "video_url": "https://youtu.be/rXmXioisxuo?sub_confirmation=1"
   },
   "SPXS11": {
    "nome": "SPX REAL ESTATE MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -5894,21 +5870,6 @@
    "video_url": "https://youtu.be/LRPd6xCsu_I?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/topp11-r-045-por-cota-e-consolidacao-de.html"
   },
-  "TORD11": {
-   "nome": "TORDESILHAS EI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 0.9,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.01,
-    "tipo": "rendimento",
-    "data_com": "2026-12-07",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403416"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/10/os-5-fiis-que-menos-renderam-desde.html"
-  },
   "RZAT11": {
    "nome": "RIZA ARCTIUM REAL ESTATE FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
    "tipo": "FII",
@@ -5943,6 +5904,63 @@
    },
    "video_url": "https://youtu.be/OLCeL7pvPeI?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/sptw11-aluguel-em-atraso-de-r-29.html"
+  },
+  "TORD11": {
+   "nome": "TORDESILHAS EI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 0.9,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.01,
+    "tipo": "rendimento",
+    "data_com": "2026-12-07",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403416"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/10/os-5-fiis-que-menos-renderam-desde.html"
+  },
+  "TRBL11": {
+   "nome": "TELLUS RIO BRAVO RENDA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 44.2,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.44,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397374"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1417926",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/K_x6m9jXvLA?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/trbl11-venda-de-r-5267-milhoes-e-compra.html"
+  },
+  "TRNT11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII TORRE NORTE",
+   "tipo": "FII",
+   "banner": "lajes",
+   "fechamento": 129.99,
+   "data_fechamento": "2026-11-27",
+   "relatorio": {
+    "data_entrega": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416812",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/tae4xnoHLjw?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/trnt11-imovel-reavaliado-em-164-e-sem.html"
+  },
+  "TRUE11": {
+   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO TRUE MULTIESTRATÉGIA - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 25.0,
+   "data_fechamento": "2026-11-27"
   },
   "YEES11": {
    "nome": "HEDGE YEES HABITAÇÕES ECONÔMICAS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
@@ -6067,48 +6085,6 @@
    },
    "video_url": "https://youtu.be/9S4r0hRpHVw?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/tgar11-r-046-por-cota-com-resultado.html"
-  },
-  "TRBL11": {
-   "nome": "TELLUS RIO BRAVO RENDA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 44.2,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.44,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397374"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1417926",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/K_x6m9jXvLA?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/trbl11-venda-de-r-5267-milhoes-e-compra.html"
-  },
-  "TRNT11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII TORRE NORTE",
-   "tipo": "FII",
-   "banner": "lajes",
-   "fechamento": 129.99,
-   "data_fechamento": "2026-11-27",
-   "relatorio": {
-    "data_entrega": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1416812",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/tae4xnoHLjw?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/trnt11-imovel-reavaliado-em-164-e-sem.html"
-  },
-  "TRUE11": {
-   "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO TRUE MULTIESTRATÉGIA - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 25.0,
-   "data_fechamento": "2026-11-27"
   },
   "TRXF11": {
    "nome": "TRX REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -6495,8 +6471,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420658",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/vppr11-cri-quitado-e-passivo-de-r-189.html",
-   "video_url": "https://youtu.be/wybkGlB1mDo?sub_confirmation=1"
+   "video_url": "https://youtu.be/Xamb768TD30?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/vppr11-prejuizo-acumulado-de-r-1057.html"
   },
   "VRTA11": {
    "nome": "FATOR VERITA FUNDO DE INVESTIMENTO IMOBILIARIO",
@@ -6579,8 +6555,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1420656",
     "competencia": "outubro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/vslh11-r-002-por-cota-e-72-do.html",
-   "video_url": "https://youtu.be/QjEGcA2Saoo?sub_confirmation=1"
+   "video_url": "https://youtu.be/8Mz6jVfro6s?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/vslh11-resultado-contabil-negativo-de-r.html"
   },
   "VTOT11": {
    "nome": "VINCI IMOBILIÁRIO TOTAL RETURN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -6602,67 +6578,6 @@
    },
    "analise_url": "https://www.analisandofiis.com.br/2026/12/vtot11-r-085-por-cota-resultado-de-r.html",
    "video_url": "https://youtu.be/7-wBCdBJ8Ro?sub_confirmation=1"
-  },
-  "VVCR11": {
-   "nome": "V2 RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "fechamento": 8.0,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.09,
-    "tipo": "rendimento",
-    "data_com": "2026-12-16",
-    "data_pagamento": "2026-12-23",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414365"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418877",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/BQjo1WG5w-I?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/vvcr11-resultado-sobe-r-198-milhao-com.html"
-  },
-  "VVDI11": {
-   "nome": "V2 RECEBÍVEIS CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "papel",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-12-07",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403072"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-22",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418934",
-    "competencia": "novembro/2026"
-   },
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/vvdi11-r-011-por-cota-e-carteira-de-10.html",
-   "video_url": "https://youtu.be/jOPOFLwo0Mw?sub_confirmation=1"
-  },
-  "WHGR11": {
-   "nome": "WHG REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA",
-   "tipo": "FII",
-   "banner": "imobiliario",
-   "fechamento": 8.15,
-   "data_fechamento": "2026-11-27",
-   "provento": {
-    "valor": 0.1,
-    "tipo": "rendimento",
-    "data_com": "2026-11-30",
-    "data_pagamento": "2026-12-14",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397202"
-   },
-   "relatorio": {
-    "data_entrega": "2026-12-21",
-    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1417268",
-    "competencia": "novembro/2026"
-   },
-   "video_url": "https://youtu.be/-7KrqzKbGbs?sub_confirmation=1",
-   "analise_url": "https://www.analisandofiis.com.br/2026/12/whgr11-r-010-por-cota-em-novembro-e-692.html"
   },
   "WPLZ11": {
    "nome": "SHOPPING WEST PLAZA FUNDO DE INVESTIMENTO IMOBILIARIO DE RESPONSABILIDADE LIMITADA",
@@ -6738,8 +6653,8 @@
     "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1419637",
     "competencia": "novembro/2026"
    },
-   "analise_url": "https://www.analisandofiis.com.br/2026/11/xpca11-r-009-por-cota-acima-do.html",
-   "video_url": "https://youtu.be/ReaJoPq97WE?sub_confirmation=1"
+   "video_url": "https://youtu.be/v385UITMZ-c?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/xpca11-r-009-por-cota-yield-de-154-e.html"
   },
   "XPCI11": {
    "nome": "XP CRÉDITO IMOBILIÁRIO - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
@@ -6761,6 +6676,67 @@
    },
    "video_url": "https://youtu.be/lSJ9YJHm0Gk?sub_confirmation=1",
    "analise_url": "https://www.analisandofiis.com.br/2026/12/xpci11-r-085-por-cota-49-cris-e-r-74191.html"
+  },
+  "VVCR11": {
+   "nome": "V2 RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "fechamento": 8.0,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.09,
+    "tipo": "rendimento",
+    "data_com": "2026-12-16",
+    "data_pagamento": "2026-12-23",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1414365"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418877",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/BQjo1WG5w-I?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/vvcr11-resultado-sobe-r-198-milhao-com.html"
+  },
+  "VVDI11": {
+   "nome": "V2 RECEBÍVEIS CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "papel",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-12-07",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1403072"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-22",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1418934",
+    "competencia": "novembro/2026"
+   },
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/vvdi11-r-011-por-cota-e-carteira-de-10.html",
+   "video_url": "https://youtu.be/jOPOFLwo0Mw?sub_confirmation=1"
+  },
+  "WHGR11": {
+   "nome": "WHG REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA",
+   "tipo": "FII",
+   "banner": "imobiliario",
+   "fechamento": 8.15,
+   "data_fechamento": "2026-11-27",
+   "provento": {
+    "valor": 0.1,
+    "tipo": "rendimento",
+    "data_com": "2026-11-30",
+    "data_pagamento": "2026-12-14",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1397202"
+   },
+   "relatorio": {
+    "data_entrega": "2026-12-21",
+    "documento_url": "https://fnet.bmfbovespa.com.br/fnet/publico/downloadDocumento?id=1417268",
+    "competencia": "novembro/2026"
+   },
+   "video_url": "https://youtu.be/-7KrqzKbGbs?sub_confirmation=1",
+   "analise_url": "https://www.analisandofiis.com.br/2026/12/whgr11-r-010-por-cota-em-novembro-e-692.html"
   },
   "VVMR11": {
    "nome": "V2 MULTI RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -6943,7 +6919,7 @@
    "analise_url": "https://www.analisandofiis.com.br/2026/12/zavi11-r-011-por-cota-ocupacao-de-995-e.html"
   }
  },
- "giro_url": "https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-25-de.html",
+ "giro_url": "https://www.analisandofiis.com.br/2026/12/giro-de-fiis-e-fiagros-de-26-de.html",
  "banners_url": "https://dgncanaisdigitais-analisando-fiis.github.io/painel-analisando-fiis/banners",
  "fontes": {
   "proventos": "FNET (B3/CVM)",
